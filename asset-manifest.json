@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Dream-House/static/css/main.fca5a592.css",
+    "main.js": "/Dream-House/static/js/main.d1e80926.js",
+    "static/js/453.e9e7ec89.chunk.js": "/Dream-House/static/js/453.e9e7ec89.chunk.js",
+    "static/media/House4.jpg": "/Dream-House/static/media/House4.738f286ff0c351b1f361.jpg",
+    "static/media/House2.jpg": "/Dream-House/static/media/House2.6255a31312f391e9dbb5.jpg",
+    "static/media/House1.jpg": "/Dream-House/static/media/House1.b8228236aa71fe4df89a.jpg",
+    "static/media/House7.jpg": "/Dream-House/static/media/House7.b37f46a5080286e6a365.jpg",
+    "static/media/House8.jpg": "/Dream-House/static/media/House8.33164c0e6289595aa315.jpg",
+    "static/media/House6.jpg": "/Dream-House/static/media/House6.5fa6ad454aca2a5d6504.jpg",
+    "static/media/House5.jpg": "/Dream-House/static/media/House5.3a70f31ce6271ed2b362.jpg",
+    "static/media/House3.jpg": "/Dream-House/static/media/House3.2dde7d0bf7aa81e455a5.jpg",
+    "index.html": "/Dream-House/index.html",
+    "main.fca5a592.css.map": "/Dream-House/static/css/main.fca5a592.css.map",
+    "main.d1e80926.js.map": "/Dream-House/static/js/main.d1e80926.js.map",
+    "453.e9e7ec89.chunk.js.map": "/Dream-House/static/js/453.e9e7ec89.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fca5a592.css",
+    "static/js/main.d1e80926.js"
+  ]
+}
